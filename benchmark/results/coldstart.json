@@ -1,0 +1,77 @@
+{
+ "puppeteer": "25.9.0",
+ "node": "v22.18.0",
+ "platform": "win32 x64",
+ "runs": 5,
+ "modes": {
+  "'shell' (legacy)": {
+   "chromium": "HeadlessChrome/152.0.7977.54",
+   "cold_start_ms": {
+    "median": 409,
+    "all": [
+     762,
+     409,
+     411,
+     380,
+     384
+    ]
+   },
+   "rss_mb": {
+    "median": 209,
+    "all": [
+     209,
+     209,
+     214,
+     212,
+     209
+    ]
+   }
+  },
+  "true (new headless)": {
+   "chromium": "Chrome/152.0.7977.54",
+   "cold_start_ms": {
+    "median": 825,
+    "all": [
+     2560,
+     892,
+     825,
+     783,
+     797
+    ]
+   },
+   "rss_mb": {
+    "median": 376,
+    "all": [
+     367,
+     377,
+     380,
+     374,
+     376
+    ]
+   }
+  },
+  "false (headful)": {
+   "chromium": "Chrome/152.0.7977.54",
+   "cold_start_ms": {
+    "median": 907,
+    "all": [
+     916,
+     907,
+     866,
+     878,
+     909
+    ]
+   },
+   "rss_mb": {
+    "median": 392,
+    "all": [
+     392,
+     388,
+     392,
+     382,
+     393
+    ]
+   }
+  }
+ }
+}

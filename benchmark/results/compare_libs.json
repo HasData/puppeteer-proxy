@@ -1,0 +1,47 @@
+{
+ "runs": 5,
+ "node": "v22.18.0",
+ "platform": "win32 x64",
+ "libs": {
+  "puppeteer": {
+   "version": "25.9.0",
+   "chromium": "Chrome/152.0.7977.54",
+   "cold_start_ms": {
+    "median": 830,
+    "all": [
+     1236,
+     817,
+     830,
+     841,
+     828
+    ]
+   },
+   "rss_mb": {
+    "median": 380,
+    "all": [
+     384,
+     380,
+     376,
+     382,
+     380
+    ]
+   }
+  },
+  "playwright": {
+   "version": "1.62.1",
+   "chromium": "151.0.7922.34",
+   "cold_start_ms": {
+    "median": 272,
+    "all": [
+     2253,
+     272,
+     275,
+     272,
+     266
+    ]
+   },
+   "rss_mb": null
+  }
+ },
+ "cold_start_ratio": 3.05
+}

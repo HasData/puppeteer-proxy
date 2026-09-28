@@ -1,0 +1,45 @@
+{
+ "puppeteer": "25.9.0",
+ "shell": {
+  "webdriver": true,
+  "plugins": 0,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.7977.54 Safari/537.36",
+  "languages": [
+   "en-US"
+  ],
+  "hardwareConcurrency": 8,
+  "browserVersion": "HeadlessChrome/152.0.7977.54"
+ },
+ "new": {
+  "webdriver": true,
+  "plugins": 5,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/152.0.0.0 Safari/537.36",
+  "languages": [
+   "en-US"
+  ],
+  "hardwareConcurrency": 8,
+  "browserVersion": "Chrome/152.0.7977.54"
+ },
+ "headful": {
+  "webdriver": true,
+  "plugins": 5,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+  "languages": [
+   "en-US"
+  ],
+  "hardwareConcurrency": 8,
+  "browserVersion": "Chrome/152.0.7977.54"
+ },
+ "new+stealth": {
+  "webdriver": false,
+  "plugins": 5,
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36",
+  "languages": [
+   "en-US",
+   "en"
+  ],
+  "hardwareConcurrency": 4,
+  "browserVersion": "Chrome/152.0.7977.54"
+ },
+ "circular": {}
+}

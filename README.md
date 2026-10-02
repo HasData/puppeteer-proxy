@@ -2,7 +2,7 @@
 
 ![Node.js 18 or newer badge](https://img.shields.io/badge/node.js-18+-green)
 
-[![HasData, the web scraping API some examples call](banner.png)](https://hasdata.com/)
+[![HasData, the web scraping API some examples call](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme)
 
 This repo contains working examples of using **proxies in Puppeteer** for scraping, from a static proxy to full pool rotation with a blacklist, plus a measured benchmark of headless modes. It is a collection of runnable scripts, not a request-proxying library. Node.js 18+, no extra frameworks.
 
@@ -124,7 +124,7 @@ Keeps only working proxies for stable scraping.
 
 ## Disclaimer
 
-These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal).
+These examples are for **educational purposes** only. Learn more about [the legality of web scraping](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme).
 
 
 
@@ -138,7 +138,7 @@ The `benchmark/` folder carries three measurements with raw JSON in `benchmark/r
 
 ## 📎 More Resources
 
-* [How to Set Up Proxy in Puppeteer](https://hasdata.com/blog/puppeteer-proxy), the tutorial these scripts follow
-* [Puppeteer Web Scraping](https://hasdata.com/blog/puppeteer-web-scraping), where the benchmark numbers live
+* [How to Set Up Proxy in Puppeteer](https://hasdata.com/blog/puppeteer-proxy?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme), the tutorial these scripts follow
+* [Puppeteer Web Scraping](https://hasdata.com/blog/puppeteer-web-scraping?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme), where the benchmark numbers live
 * [Join the community on Discord](https://discord.com/invite/QeuPtWpkAt)
 * [Star this repo if helpful ⭐](#)

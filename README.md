@@ -1,5 +1,9 @@
 # Puppeteer Proxy Examples (Node.js)
 
+To get pages without running browsers and proxies yourself, use the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy) from HasData.
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy)
+
 ![Node.js 18 or newer badge](https://img.shields.io/badge/node.js-18+-green)
 
 [![HasData, the web scraping API some examples call](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme)

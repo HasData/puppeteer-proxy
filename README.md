@@ -136,6 +136,8 @@ The `benchmark/` folder carries three measurements with raw JSON in `benchmark/r
 
 `coldstart.js` prices the modes, and the legacy shell starts in 409 ms median against the slower full browser. `compare_libs.js` puts Puppeteer next to Playwright on the same machine, 830 ms cold start and 380 MB RSS median for Puppeteer over five runs. The raw files carry every run.
 
+These examples come from the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme-link) under one key.
+
 ## 📎 More Resources
 
 * [How to Set Up Proxy in Puppeteer](https://hasdata.com/blog/puppeteer-proxy?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme), the tutorial these scripts follow

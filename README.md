@@ -2,7 +2,7 @@
 
 ![Node.js 18 or newer badge](https://img.shields.io/badge/node.js-18+-green)
 
-[![HasData, the web scraping API some examples call](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme)
+[![HasData, the team behind these examples](banner.png)](https://hasdata.com/?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme)
 
 This repo contains working examples of using **proxies in Puppeteer** for scraping, from a static proxy to full pool rotation with a blacklist, plus a measured benchmark of headless modes. It is a collection of runnable scripts, not a request-proxying library. Node.js 18+, no extra frameworks.
 
@@ -62,6 +62,8 @@ Run any script with:
 ```bash
 node examples/static_proxy.js
 ```
+
+The proxy addresses in the scripts are placeholders such as `http://proxyhost:port`. Put your own proxy in before you run one.
 
 ---
 
@@ -142,5 +144,5 @@ These examples come from the HasData team. HasData is a web scraping API for hig
 
 * [How to Set Up Proxy in Puppeteer](https://hasdata.com/blog/puppeteer-proxy?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme), the tutorial these scripts follow
 * [Puppeteer Web Scraping](https://hasdata.com/blog/puppeteer-web-scraping?utm_source=github&utm_medium=syndication&utm_campaign=puppeteer-proxy&utm_content=puppeteer-proxy-readme), where the benchmark numbers live
-* [Join the community on Discord](https://discord.com/invite/QeuPtWpkAt)
+* [Join the community on Discord](https://hasdata.com/join-discord)
 * [Star this repo if helpful ⭐](#)

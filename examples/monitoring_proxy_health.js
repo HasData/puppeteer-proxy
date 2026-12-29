@@ -6,10 +6,11 @@ const proxies = ['http://proxy1:8000', 'http://proxy2:8000'];
 (async () => {
   for (let proxy of proxies) {
     try {
+      const { hostname, port, protocol } = new URL(proxy);
       const res = await axios.get('https://httpbin.org/ip', {
         proxy: {
-          host: 'proxyhost',
-          port: 8000
+          host: hostname,
+          port: Number(port) || (protocol === 'https:' ? 443 : 80)
         },
         timeout: 3000
       });

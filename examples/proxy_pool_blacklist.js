@@ -8,17 +8,19 @@ let proxyPool = [
 ];
 
 async function useProxy(proxy) {
+  let browser;
   try {
-    const browser = await puppeteer.launch({ args: [`--proxy-server=${proxy}`] });
+    browser = await puppeteer.launch({ args: [`--proxy-server=${proxy}`] });
     const page = await browser.newPage();
     await page.goto('https://httpbin.org/ip', { timeout: 5000 });
     console.log(`Proxy success: ${proxy}`);
     console.log(await page.content());
-    await browser.close();
     return true;
   } catch (err) {
     console.log(`Proxy failed: ${proxy}`);
     return false;
+  } finally {
+    if (browser) await browser.close();
   }
 }
 

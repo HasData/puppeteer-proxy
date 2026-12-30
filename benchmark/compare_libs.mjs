@@ -1,10 +1,11 @@
-// Row 84, second half: the same cold-start test for both libraries on the same machine.
+// The same cold-start test for both libraries on the same machine.
 //
 // The comparison table quotes Puppeteer against Playwright from an older run on an older Chromium.
 // This runs both now, in the same process pattern, and prints the Chromium each one drives, so the
 // pair is comparable and traceable.
 //
-// Usage: node compare_libs.js [runs]
+// Usage: node compare_libs.mjs [runs]
+// Writes results/compare_libs.json next to this script. RSS is read through PowerShell, Windows only.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,7 +15,7 @@ import puppeteer from 'puppeteer';
 import { chromium } from 'playwright';
 
 const RUNS = Number(process.argv[2] || 5);
-const STUDY = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'study');
+const STUDY = path.join(path.dirname(fileURLToPath(import.meta.url)), 'results');
 fs.mkdirSync(STUDY, { recursive: true });
 
 const median = (xs) => {

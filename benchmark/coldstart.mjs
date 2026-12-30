@@ -1,11 +1,11 @@
-// Row 84: cold-start and RSS per headless mode, with the versions the numbers belong to.
+// Cold-start and RSS per headless mode, with the versions the numbers belong to.
 //
 // The cluster carries two different cold-start figures for the same thing, taken in different runs
 // with neither naming a Chromium build. This measures all three modes again and prints the versions
 // alongside, so the number is traceable rather than just quoted.
 //
-// Usage: node coldstart.js [runs]
-// Writes study/coldstart.json next to this script's verify folder.
+// Usage: node coldstart.mjs [runs]
+// Writes results/coldstart.json next to this script.
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -14,7 +14,7 @@ import puppeteer from 'puppeteer';
 
 const RUNS = Number(process.argv[2] || 5);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const STUDY = path.join(HERE, '..', 'study');
+const STUDY = path.join(HERE, 'results');
 fs.mkdirSync(STUDY, { recursive: true });
 
 const MODES = [
